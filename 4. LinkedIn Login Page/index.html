@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <!-- favicon icon -->
+        <link rel='icon' href='https://cdn1.iconfinder.com/data/icons/logotypes/32/circle-linkedin-512.png'/>
+        
+        <!-- webpage title -->
+        <title>Linked | Login</title>
+        
+        <!-- cdn link for tailwind css -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+        <!-- google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+        <style>
+            .google-class:hover{
+                box-shadow: 0px 0px 16px tomato;
+                transition: all .25s ease-in-out;
+            }
+            .google-class:focus, .google-class:active{
+                transform: scale(0.9);
+            }
+
+        </style>
+
+    </head>
+    <body style="font-family: Rubik, sans-serif !important;">
+        <div class='flex items-center text-[#007bb5] m-0 p-4'>
+            <h1 class='mr-[2px] text-[40px] font-semibold'>Linked</h1>
+            <img class='h-10' src='https://cdn1.iconfinder.com/data/icons/logotypes/32/circle-linkedin-512.png' alt='Linked In' />
+        </div>
+        <div class="flex mt-10 flex-col conten-center items-center min-h-[70vh]">
+            <h1 class="text-[40px]">Sign In</h1>
+
+            <div style="justify-content: center;" class="google-class flex content-center items-center border py-2 rounded-3xl cursor-pointer min-w-[250px]">
+                <img class="h-4 mx-2" src='https://w7.pngwing.com/pngs/326/85/png-transparent-google-logo-google-text-trademark-logo.png' alt='google' />
+                <p>Continue with google</p>
+            </div>
+
+            <div style="justify-content: center;" class="mt-2 google-class flex content-center items-center py-2 border rounded-3xl cursor-pointer min-w-[250px]">
+                <img class="h-4 mx-2" src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwfcpK7cNy59RBJiMdS2z4nJZDiT_C17nvHw&s' alt='apple' />
+                <p>Continue with apple</p>
+            </div>
+
+            <p class="my-10">OR</p>
+
+            <input class="p-2 border rounded-lg my-2 min-w-[250px]" placeholder="Email or Phone"/>
+            <input class="p-2 border rounded-lg my-2 min-w-[250px]" placeholder="Password" type='password' />
+            <p class="text-[#007bb5] font-semibold">Forgot Password</p>
+            <div class="flex items-center">
+                <input type='checkbox' />
+                <p class="ml-2">Keep me logged in</p>
+            </div>
+            <button class="bg-[#0A66C2] rounded-3xl px-4 py-2 mt-2 text-white min-w-[250px]">SignIn</button>
+        </div>
+        <div class="flex justify-center ">
+            <div class="flex text-gray-500 justify-between w-[700px]">
+                <p>English (UK)</p>
+                <p>मराठी</p>
+                <p>हिन्दी</p>
+                <p>اردو</p>
+                <p>ગુજરાતી</p>
+                <p>ಕನ್ನಡ</p>
+                <p>ਪੰਜਾਬੀ</p>
+                <p>தமிழ்</p>
+                <p>বাংলা</p>
+                <p>తెలుగు</p>
+                <p>മലയാളം</p>
+            </div>
+        </div>
+    </body>
+</html>

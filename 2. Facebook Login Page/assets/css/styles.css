@@ -1,0 +1,92 @@
+*{
+    font-family: "Raleway", sans-serif;
+}
+
+.facebook-logo {
+    width: 240px
+}
+
+.box-red{
+    background-color: rosybrown;
+    height: 100px;
+    width: 100px;
+    border: 1px solid red ;
+}
+
+.column-content-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-content-center {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.form-wrapper{
+    padding: 10px 25px;
+    width: 18%;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, .6)
+}
+
+.form-input{
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0, 0, 0, .3);
+}
+
+
+
+.login-text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: #1877f2;
+    width: 100%;
+    border: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.d-flex{
+    display: flex;
+}
+
+.flex-row{
+    flex-direction: row;
+}
+
+.items-center{
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    margin: 15px auto;
+    font-size: 14px;
+    color:#1877f2;
+}
+
+.horizontal-line {
+    height:1px;
+    width:50px;
+    background-color:gray
+}
+
+.or-text{
+    margin:0px 15px;
+    color:gray
+}
